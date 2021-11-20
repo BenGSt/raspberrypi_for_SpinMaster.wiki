@@ -7,7 +7,7 @@ Intended to be the main human interface of the machine, it is a web page with an
 
    for shellinabox full screen https://\<spinmater-ip-here\>:4200 
 
-   Changes made to grafana on http://\<spinmater-ip-here\> (port 80) will not be saved, use admin portal.
+   TODO: Changes made to grafana on http://\<spinmater-ip-here\> (port 80) will not be saved, use admin portal.
 
 
  # TODO:
