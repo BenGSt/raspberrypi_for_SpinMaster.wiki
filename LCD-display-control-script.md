@@ -1,22 +1,31 @@
 Hi Yoav, I took the liberty of explaining how I think this page should look, please contact me with any comments, or write them here. Thanks.
 
-Usage: python script_name.py <required args> [options]
+ # Usage:
+ python script_name.py <required args> [options]
 
 Available Options: 
-    -
-    -
-    -
+
+   -
+
+   -
+
+   -
 
 Dependencies:
-   ./lcd_spinmaster/drivers/
+
+   - ./lcd_spinmaster/drivers/
+
+Location:  ./lcd_spinmaster/
+
 
 Tests:
+
     -
-Location:
-    /lcd_spinmaster/
 
 
-Additional development required:
+
+
+ # Additional development required:
 1. timer feature - e.g. lcd_ctrl --print "Hello SpinMaster" --time 30s
 2. clear screen : lcd_ctrl --wipe
 3. control each line in the screen separately: lcd_ctrl --line 1 --wipe --line 2 --print "Running Test: a.test" --time 10s
