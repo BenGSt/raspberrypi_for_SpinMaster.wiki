@@ -1,3 +1,5 @@
+Hi Yoav, I took the liberty of explaining how I think this page should look, please contact me with any comments, or write them here. Thanks.
+
 Usage: python script_name.py <required args> [options]
 
 Available Options: 
