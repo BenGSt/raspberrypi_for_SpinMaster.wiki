@@ -1,1 +1,25 @@
-////
+Usage: python script_name.py <required args> [options]
+
+Available Options: 
+    -
+    -
+    -
+
+Dependencies:
+   ./lcd_spinmaster/drivers/
+
+Tests:
+    -
+Location:
+    /lcd_spinmaster/
+
+
+Additional development required:
+1. timer feature - e.g. lcd_ctrl --print "Hello SpinMaster" --time 30s
+2. clear screen : lcd_ctrl --wipe
+3. control each line in the screen separately: lcd_ctrl --line 1 --wipe --line 2 --print "Running Test: a.test" --time 10s
+4. scrolling text: lcd_ctrl --line 2 --print "long text ssssssssssssssssssssssssssssssssssss" --scroll 
+
+The above features are implemented as python functions the examples in ./lcd_spinmaster/lcd/ .
+
+5. I suggest you  rename the script to lcd_ctrl and make it executable in the shell as ./lcd_ctrl <options> (not python lcd_ctrl).  
