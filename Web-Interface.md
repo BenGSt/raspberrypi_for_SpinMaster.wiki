@@ -16,3 +16,10 @@ Intended to be the main human interface of the machine, it is a web page with an
 
    2. Figure out how to setup the grafana dashboards as automatically as possible (importing JSON?, CLI?, copy DB and files?)
     
+
+ # Screenshots:
+![](https://github.com/BenGSt/raspberrypi_for_SpinMaster/blob/Ben/images/web_interface_ver1.png)
+ 
+.
+
+![](https://github.com/BenGSt/raspberrypi_for_SpinMaster/blob/Ben/images/web_interface_ver1_pic2.png)
