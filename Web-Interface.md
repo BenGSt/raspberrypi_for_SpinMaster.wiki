@@ -1,0 +1,13 @@
+The web interface is designed as a web page with an embedded grafana dashboard for displaying the machine's state and various experiment data, an embedded terminal (shellinabox) for full control if necessary, and some panels (yet to be determined) for configuration and control of the crystallization process i.e. the experiment.  
+
+Usage: enter http://<spinmater-ip-here> in a browser on your computer.
+       for grafana admin portal http://<spinmater-ip-here>:3000 
+       for shellinabox full screen https://<spinmater-ip-here>:4200 
+
+       Changes made to grafana on http://<spinmater-ip-here> (port 80) will not be saved, use admin portal.
+
+
+TODO:
+    1. Document current setup (including influxdb, telegraf, shellinabox) in the main README, possibly draw a detailed schematic.  
+    2. Figure out how to setup the grafana dashboards as automatically as possible (importing JSON?, CLI?, copy DB and files?)
+    
