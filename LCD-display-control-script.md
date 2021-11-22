@@ -34,4 +34,4 @@ Tests:
 
 The above features are implemented as python functions the examples in ./lcd_spinmaster/lcd/ // @Yoav: ok
 
-5. I suggest you  rename the script to lcd_ctrl and make it executable in the shell as ./lcd_ctrl <options> (not python lcd_ctrl).  // @Yoav: ok
+5. I suggest you  rename the script to lcd_ctrl and make it executable in the shell as ./lcd_ctrl <options> (not python lcd_ctrl).  // @Yoav: done
