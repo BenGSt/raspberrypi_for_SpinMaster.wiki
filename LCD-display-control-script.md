@@ -42,7 +42,7 @@ Tests:
 
 @yoav: 5. print from file lcd_ctrl --full_screen --print --file ".\address"
 
-@Ben: Nice! change ".\address" to <path>:    print from file lcd_ctrl --full_screen --print --file <path>
+@Ben: Nice! change ".\address" to \<path\>:    print from file lcd_ctrl --full_screen --print --file \<path\>
 
 
 The above features are implemented as python functions the examples in ./lcd_spinmaster/lcd/ // @Yoav: ok
