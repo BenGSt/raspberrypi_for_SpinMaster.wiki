@@ -28,9 +28,20 @@ Tests:
  # Additional development required:
 1. timer feature - e.g. lcd_ctrl --print "Hello SpinMaster" --time 30s // @Yoav: ok
 2. clear screen : lcd_ctrl --wipe                                      // @Yoav: ok
-3. control each line in the screen separately: lcd_ctrl --line 1 --wipe --line 2 --print "Running Test: a.test" --time 10s // @Yoav: Good idea, maybe also add a full screen option? --full_screen ?
-4. scrolling text: lcd_ctrl --line 2 --print "long text ssssssssssssssssssssssssssssssssssss" --scroll // // @Yoav: scrolling horizontally?
+3. control each line in the screen separately: lcd_ctrl --line 1 --wipe --line 2 --print "Running Test: a.test" --time 10s // 
+
+@Yoav: Good idea, maybe also add a full screen option? --full_screen ?
+
+@Ben: Sure if you want to.
+
+4. scrolling text: lcd_ctrl --line 2 --print "long text ssssssssssssssssssssssssssssssssssss" --scroll // 
+
+// @Yoav: scrolling horizontally?
+
+@Ben: Yes.
+
 @yoav: 5. print from file lcd_ctrl --full_screen --print --file ".\address"
+
 
 The above features are implemented as python functions the examples in ./lcd_spinmaster/lcd/ // @Yoav: ok
 
