@@ -1,0 +1,1 @@
+https://blog.robertelder.org/ds18b20-raspberry-pi-setup-pullup/#:~:text=As%20a%20result%2C%20we%20need,pull%2Dup%20resistor%20in%20the
