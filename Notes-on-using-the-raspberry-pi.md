@@ -23,7 +23,11 @@ There are 3 ways to generate PWM: Fully hardware PWM, DMA timed PWM, Software Ti
 Read more here: https://raspberrypi.stackexchange.com/questions/100641/whats-the-difference-between-soft-pwm-and-pwm
 
   Hardware PWM: 
-  
+    # enable pwm 
+    echo dtoverlay=pwm,pin=18,func=2 >> /boot/config.txt
+    reboot 
+
+    # another version
     dtoverlay=pwm-2chan-with-clk
     # Without arguments, GPIO_18 is the default pin for PWM0 and GPIO_19 is the default for PWM1.
 
