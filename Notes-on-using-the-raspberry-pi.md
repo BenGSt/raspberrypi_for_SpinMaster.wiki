@@ -22,5 +22,25 @@ There are 3 ways to generate PWM: Fully hardware PWM, DMA timed PWM, Software Ti
 
 Read more here: https://raspberrypi.stackexchange.com/questions/100641/whats-the-difference-between-soft-pwm-and-pwm
 
-Hardware PWM: 
+  Hardware PWM: 
+  
+    dtoverlay=pwm-2chan-with-clk
+    # Without arguments, GPIO_18 is the default pin for PWM0 and GPIO_19 is the default for PWM1.
+
+    # Suppose you wanted to use GPIO_12 for PWM0 and GPIO_13 for PWM1, then you could provide arguments to the overlay like this
+    dtoverlay=pwm-2chan,pin=12,func=4,pin2=13,func2=4
+
+
+    
+    # Prior to using a channel you must export it first.
+    echo 0 > /sys/class/pwm/pwmchip0/export 
+
+    # Here is a 100 Hz pulse with an 80% duty cycle.
+    echo 10000000 > /sys/class/pwm/pwmchip0/pwm0/period
+    echo 8000000 > /sys/class/pwm/pwmchip0/pwm0/duty_cycle
+    echo 1 > /sys/class/pwm/pwmchip0/pwm0/enable
+
+ #PWM sysfs interface can be found in the Linux documentation: https://www.kernel.org/doc/Documentation/pwm.txt
+
+
 https://jumpnowtek.com/rpi/Using-the-Raspberry-Pi-Hardware-PWM-timers.html
