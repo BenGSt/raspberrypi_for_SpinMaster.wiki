@@ -22,7 +22,8 @@ There are 3 ways to generate PWM: Fully hardware PWM, DMA timed PWM, Software Ti
 
 Read more here: https://raspberrypi.stackexchange.com/questions/100641/whats-the-difference-between-soft-pwm-and-pwm
 
-  Hardware PWM: 
+  Hardware PWM (2 channels availabe, on 2 pins each, chan 0: 18/12, chan 1: 19/13): 
+    
     # enable pwm 
     echo dtoverlay=pwm,pin=18,func=2 >> /boot/config.txt
     reboot 
