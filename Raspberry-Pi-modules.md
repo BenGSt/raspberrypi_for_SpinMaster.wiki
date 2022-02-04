@@ -4,5 +4,5 @@ find /lib/modules/$(uname -r) -type f -name '*.ko*'
 # list loaded modules
 lsmod
 
-# laod pwm module
+# load pwm module
  modprobe pwm-bcm2835
