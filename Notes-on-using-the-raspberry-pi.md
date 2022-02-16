@@ -45,7 +45,21 @@ Read more here: https://raspberrypi.stackexchange.com/questions/100641/whats-the
     echo 8000000 > /sys/class/pwm/pwmchip0/pwm0/duty_cycle
     echo 1 > /sys/class/pwm/pwmchip0/pwm0/enable
 
- #PWM sysfs interface can be found in the Linux documentation: https://www.kernel.org/doc/Documentation/pwm.txt
+    #PWM sysfs interface can be found in the Linux documentation: https://www.kernel.org/doc/Documentation/pwm.txt
+    https://jumpnowtek.com/rpi/Using-the-Raspberry-Pi-Hardware-PWM-timers.html
+  
+
+  DMA PWM (?channels available, on  pins ?):
+    # how it works: 
+    https://iosoft.blog/2020/05/25/raspberry-pi-dma-programming/
+
+    We will use the RPIO software bundle for dma pwm in this project. 
+    https://pythonhosted.org/RPIO/
 
 
-https://jumpnowtek.com/rpi/Using-the-Raspberry-Pi-Hardware-PWM-timers.html
+
+
+
+
+
+
