@@ -55,6 +55,9 @@ Read more here: https://raspberrypi.stackexchange.com/questions/100641/whats-the
 
     We will use the RPIO software bundle for dma pwm in this project. 
     https://pythonhosted.org/RPIO/
+    
+    sudo python3 -m pip install RPIO
+
 
 
 
