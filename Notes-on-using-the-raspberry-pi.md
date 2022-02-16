@@ -53,10 +53,8 @@ Read more here: https://raspberrypi.stackexchange.com/questions/100641/whats-the
     # how it works: 
     https://iosoft.blog/2020/05/25/raspberry-pi-dma-programming/
 
-    We will use the RPIO software bundle for dma pwm in this project. 
-    https://pythonhosted.org/RPIO/
-    
-    sudo python3 -m pip install RPIO
+    We will use the pigpio software bundle for dma pwm in this project. 
+
 
 
 
